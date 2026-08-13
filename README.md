@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://raw.githubusercontent.com/omkarcloud/botasaurus/master/images/mascot.png" alt="wappalyzer python" />
+  <img src="https://www.omkar.cloud/images/tools/website-email-contact-scraper/logo.png" alt="website email contact scraper" />
 </p>
 <div align="center" style="margin-top: 0;">
   <h1>✨ Wappalyzer Python 🔍</h1>
